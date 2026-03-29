@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+node_modules/
+web/dist/
+yarn.lock
+.env
+*.egg-info/
